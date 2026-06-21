@@ -1,0 +1,11 @@
+<i class="fa-solid fa-arrow-down"></i> - Under arrow
+
+<i class="fa-solid fa-globe"></i> - Globe
+
+<i class="fa-solid fa-star"></i> - Full Star
+
+<i class="fa-solid fa-star-half"></i> - Half Star
+
+<i class="fa-solid fa-check"></i> - True
+
+*** F1F3FD --> button background color ***
